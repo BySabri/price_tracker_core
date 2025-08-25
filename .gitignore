@@ -1,0 +1,12 @@
+app_interface.png
+__pycache__/
+.idea/
+.env
+.env.*
+sites/site_list.txt
+sites/c/products_output_c_4.txt
+sites/e/products_output_e_3.txt
+sites/k/products_output_k-3.txt
+sites/m/products_output_m.txt
+sites/my/products_output_my_3.txt
+main_scraping/scraper_log.txt
